@@ -1,7 +1,9 @@
 ## Preq
 
 * NODE_ENV=local
-* JWT_SECRET=some secret string
+* JWT_SECRET="some secret string"
+* DATABASE_URL="database url"
+  * Required in production
 
 ## Installation
 
