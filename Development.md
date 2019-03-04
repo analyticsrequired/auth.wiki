@@ -11,3 +11,11 @@
 ## Running
 
 1. Run `npm run start:dev`
+
+## Bootstrapping
+
+An admin user will need to be inserted in to the database.
+
+```SQL
+INSERT INTO users (username, password, scope) VALUES ('username', 'password', 'admin');
+```
