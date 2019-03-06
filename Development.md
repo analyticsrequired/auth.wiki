@@ -16,8 +16,20 @@
 
 ## Bootstrapping
 
-An admin user will need to be inserted in to the database.
+A database migration runs on a fresh/reset database that will output an invitation JWT to be used on register endpoint.
 
-```SQL
-INSERT INTO users (username, password, scope) VALUES ('username', 'password', 'admin');
+### Example Payload
+
+```javascript
+{
+  "id": "admin",
+  "permissions": [
+    "invitation"
+  ],
+  "inviter": null,
+  "grant": [
+    "admin"
+  ],
+  "iat": 1551906362
+}
 ```
